@@ -1,0 +1,38 @@
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# PyCharm 配置
+.idea/
+
+# 模型、数据和日志
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.bin
+*.h5
+*.npz
+*.npy
+*.csv
+*.xlsx
+*.zip
+*.tar.gz
+*.rar
+datasets/
+data/
+runs/
+logs/
+wandb/
+lightning_logs/
+
+# 系统文件
+.DS_Store
+Thumbs.db
